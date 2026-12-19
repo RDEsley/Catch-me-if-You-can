@@ -117,28 +117,15 @@ Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) par
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
 <div align="center">
 
-<img src="https://github.com/RDEsley.png" width="100" style="border-radius:50%" alt="Richard Oliveira"/>
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
 
-**Richard Oliveira**
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
 
-*Desenvolvedor | Apaixonado por tecnologia e boas interfaces*
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-25D366?style=for-the-badge&logo=vercel&logoColor=white)](https://certificates-richard-oliveira.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RDEsley)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardesley/)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **Se este projeto te ajudou, deixe uma estrela!** ⭐
-
-*Feito com 💚 e muito código...*
+<sub>Feito em Brasília, DF</sub>
 
 </div>
